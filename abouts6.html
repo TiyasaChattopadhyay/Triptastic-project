@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Triptastic - Discover Kolkata</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: url('nouka.jpeg') no-repeat center center fixed;
+      background-size: cover;
+      background-color: #f4f4f4;
+      font-family: Arial, sans-serif;
+    }
+
+   .header {
+  padding: 10px 15px;         /* Less padding = smaller height */
+}
+
+
+    .logo img {
+      width: 140px;
+      border: 4px solid #fff;
+      border-radius: 50%;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .logo img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.7);
+    }
+
+    .navbar a {
+      margin: 0 15px;
+      font-weight: bold;
+      text-decoration: none;
+      color: #000;
+      position: relative;
+      transition: color 0.3s ease;
+      font-size: 20px;
+    }
+
+    .navbar a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 3.5px;
+      display: block;
+      margin-top: 5px;
+      right: 0;
+      background: #007BFF;
+      transition: width 0.3s ease;
+    }
+
+    .navbar a:hover {
+      color: #C6DEF1;
+    }
+
+    .navbar a:hover::after {
+      width: 100%;
+      left: 0;
+      background: #C6DEF1;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 4px;
+      background: #dcece9;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      border-radius: 0 0 50px 50px;
+      border-bottom: #eddde0;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+    }
+
+    .hero {
+      position: relative;
+      text-align: center;
+    }
+
+.hero-image {
+      width: 100%;
+      height: 700px;
+      object-fit: cover;
+      transition: transform 0.5s ease, box-shadow 0.5s ease;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      border-radius: 0 0 30px 30px;
+      opacity: 0;
+      animation: fadeInImage 1.2s ease forwards;
+    }
+    .hero-image:hover {
+      transform: scale(1.03);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    @keyframes fadeInImage {
+      to {
+        opacity: 8;
+      }
+    }
+
+    .hero-text h1{
+  position: absolute;
+  top: 2%;
+  left: 5%;
+  font-size: 60px;
+  color: rgb(255, 255, 255);
+  text-align: left;
+  font-weight: bold;
+  line-height: 1.9; /* Slightly tighter lines */
+  text-shadow: 3px 3px 8px rgba(0, 0, 0, 0); /* Optional: make it pop */
+    color: white;
+    background-image: url('gl3.jpeg'); 
+    background-size: 200%; /* Enlarged for smooth animation */
+    background-position: 0 50%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: animate-background 5s infinite alternate linear;
+}
+
+@keyframes animate-background {
+    0% {
+        background-position: 0 50%;
+    }
+    100% {
+        background-position: 100% 50%;
+    }
+}
+
+    .about-section {
+      display: flex;
+      padding: 40px 20px;
+    }
+
+    .left-images {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 40%;
+    }
+
+    .small-image img {
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+  .about-section {
+  display: flex;
+  padding: 40px 20px;
+  justify-content: center; /* ✅ Center children horizontally */
+  align-items: center;
+  gap: 20px;
+}
+
+
+    .about-text {
+  text-align: center;
+  margin: 0 auto;
+  background-color: rgba(255, 255, 255, 0.85); /* Light background for contrast */
+  padding: 30px; /* Padding inside the text box */
+  border-radius: 10px;
+  width: 60%; /* Smaller width than before */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Optional: subtle shadow */
+}
+
+    .section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 50px;
+      background-color: skyblue;
+    }
+
+    .section img {
+      width: 300px;
+      height: auto;
+      margin-right: 50px;
+    }
+
+    .section.reverse img {
+      margin-right: 0;
+      margin-left: 50px;
+    }
+
+    .text-content {
+      max-width: 500px;
+    }
+
+    h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 24px;
+      line-height: 1.8;
+      letter-spacing: 0.5px;
+    }
+
+    .subtext {
+      font-size: 15px;
+      margin-top: 20px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: grey;
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 1s ease, transform 1s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    img {
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .hero-text {
+        font-size: 40px;
+      }
+
+      .about-section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .left-images,
+      .about-text {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <img src="logowo.png" alt="Triptastic Logo" />
+    </div>
+    <nav class="navbar">
+      <a href="Samhome.php">HOME</a>
+      <a href="abouts6.html">ABOUT</a>
+      <a href="samplan.html">TRIP PLANNING</a>
+      <a href="contact.html">CONTACT US</a>
+      <a href="morepage2.html">MORE</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="abt.jpg" alt="Kolkata Street View" class="hero-image" />
+    <div class="hero-text">
+      <h1>DISCOVER <br /> THE SOUL OF <br /> KOLKATA</h1>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <div class="left-images">
+      <div class="small-image"><img src="clg1.jpg" alt="Night View" /></div>
+    </div>
+    <div class="about-text">
+      <h2>ABOUT US</h2>
+      <p><strong>Triptastic</strong> is a leading travel agency in Kolkata. It offers customized tours and exceptional services, showing Kolkata's rich history, vibrant culture, and iconic landmarks.</p>
+      <p>Our professional and experienced team members provide local expertise to curate memorable experiences tailored to your preferences and interests.</p>
+      <p>We aim to bring innovative experiences to ensure you have complete memorable experiences tailored to your preferences and interests.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <img src="msn.jpg" alt="Teamwork Image" />
+    <div class="text-content">
+      <h1>OUR MISSION</h1>
+      <p>To offer authentic, personalized, and unforgettable travel experiences across Kolkata and beyond, celebrating the city's rich heritage, culture, and warmth, while ensuring seamless service, sustainable tourism, and lasting memories for every traveler.</p>
+      <div class="subtext">Personalized Travel Experiences</div>
+    </div>
+  </section>
+
+  <section class="section reverse">
+    <div class="text-content">
+      <h1>OUR VISION</h1>
+      <p>To be the most trusted gateway for travelers seeking to discover the soul of Kolkata — blending its timeless heritage, vibrant culture, and modern spirit into unforgettable journeys.</p>
+    </div>
+    <img src="vsn.jpg" alt="Friends Image" />
+  </section>
+</body>
+</html>

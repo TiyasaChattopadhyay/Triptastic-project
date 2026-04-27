@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Transport Booking Form</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-image: url('tbg.jpg'); /* Replace with your background image */
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .booking-form {
+      background: rgba(192, 233, 244, 0.95);
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      max-width: 600px;
+      width: 100%;
+    }
+
+    h2 {
+      text-align: center;
+      color: #14d534;
+      margin-bottom: 25px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border: 1px solid #1aea7b;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 25px;
+      padding: 12px;
+      background-color: #6ff558;
+      color: rgb(238, 245, 244);
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #76ea0a;
+    }
+  </style>
+</head>
+<body>
+  <form class="booking-form" action="tbook.php" method="POST">
+    <h2>Transport Booking Form</h2>
+
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" placeholder="9876543210" required>
+
+    <label for="vehicle">Select Vehicle</label>
+    <select id="vehicle" name="vehicle" required>
+      <option value="">-- Choose a Vehicle --</option>
+      <option value="Tourist Bus">Tourist Bus - ₹5,000/day</option>
+      <option value="Family SUV">Family SUV - ₹3,000/day</option>
+      <option value="Luxury Sedan">Luxury Sedan - ₹2,500/day</option>
+    </select>
+
+    <label for="date">Booking Date</label>
+    <input type="date" id="date" name="date" required>
+
+    <label for="days">Number of Days</label>
+    <input type="number" id="days" name="days" min="1" max="30" value="1" required>
+
+    <button type="submit">Book Vehicle</button>
+  </form>
+</body>
+</html>

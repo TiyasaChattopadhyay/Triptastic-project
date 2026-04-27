@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>More Kolkata Trip Packages - Triptastic</title>
+  <style>
+    :root {
+      --accent-blue: #3b82f6;
+      --card-bg: #fefefe;
+      --card-border: #cbe4fe;
+      --text-primary: #222;
+      --text-secondary: #555;
+      --btn-bg: #3b82f6;
+      --btn-hover-bg: #2563eb;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f3f6fb;
+      color: var(--text-primary);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      width: 100%;
+      padding: 40px 20px 30px;
+      text-align: center;
+      color: white;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+      background:
+        linear-gradient(
+          rgba(59, 130, 246, 0.75),
+          rgba(37, 99, 235, 0.85)
+        ),
+        url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+      box-shadow: 0 6px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    header h1 {
+      font-weight: 700;
+      font-size: 2.8rem;
+      margin: 0 0 10px;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 26px;
+      background: #ffffffbb;
+      color: var(--accent-blue);
+      font-weight: 600;
+      border-radius: 30px;
+      text-decoration: none;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+      transition: background 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background: #e3f2fd;
+      box-shadow: 0 8px 18px rgba(37, 99, 235, 0.6);
+    }
+
+    .packages-container {
+      max-width: 1100px;
+      width: 90%;
+      padding: 30px 0 60px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .package-card {
+      background: var(--card-bg);
+      border: 2px solid var(--card-border);
+      border-radius: 16px;
+      box-shadow: 0 8px 18px rgba(59, 130, 246, 0.15);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .package-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 30px rgba(59, 130, 246, 0.3);
+    }
+
+    .package-img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-top-left-radius: 16px;
+      border-top-right-radius: 16px;
+      transition: transform 0.3s ease;
+    }
+
+    .package-card:hover .package-img {
+      transform: scale(1.05);
+    }
+
+    .package-content {
+      padding: 20px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .package-title {
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--accent-blue);
+    }
+
+    .package-price {
+      color: #16a34a;
+      font-weight: 700;
+      margin-bottom: 8px;
+      font-size: 1.1rem;
+    }
+
+    .package-duration {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin-bottom: 10px;
+    }
+
+    .itinerary {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+      line-height: 1.4;
+      flex-grow: 1;
+    }
+
+    .book-btn {
+      background: var(--btn-bg);
+      color: white;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 700;
+      text-align: center;
+      transition: background 0.3s ease;
+      box-shadow: 0 4px 10px rgba(59, 130, 246, 0.4);
+    }
+
+    .book-btn:hover {
+      background: var(--btn-hover-bg);
+      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.7);
+    }
+
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .package-content {
+        padding: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>More Kolkata Trip Packages</h1>
+  <a href="samplan.html" class="back-btn"> Back to Trip Planning</a>
+</header>
+
+<main class="packages-container">
+
+  <article class="package-card">
+    <img src="heritage walk.jpeg" alt="Eco Heritage Walk" class="package-img" />
+    <div class="package-content">
+      <div class="package-title">Eco Heritage Walk</div>
+      <div class="package-price">₹3,200</div>
+      <div class="package-duration">1 Day</div>
+      <div class="itinerary">
+        Explore Kolkata’s colonial-era parks and gardens with expert guides.
+      </div>
+      <a href="booknow.html" class="book-btn">Book Now</a>
+    </div>
+  </article>
+
+  <article class="package-card">
+    <img src="boatride.jpg" alt="Hooghly River Boat Ride" class="package-img" />
+    <div class="package-content">
+      <div class="package-title">Hooghly River Boat Ride</div>
+      <div class="package-price">₹1,800</div>
+      <div class="package-duration">Half Day</div>
+      <div class="itinerary">
+        Scenic boat cruise along Hooghly River with sunset views & refreshments.
+      </div>
+      <a href="booknow.html" class="book-btn">Book Now</a>
+    </div>
+  </article>
+
+  <article class="package-card">
+    <img src="art and culture.jpg" alt="Art & Culture Tour" class="package-img" />
+    <div class="package-content">
+      <div class="package-title">Art & Culture Tour</div>
+      <div class="package-price">₹4,200</div>
+      <div class="package-duration">2 Days</div>
+      <div class="itinerary">
+        Visit art galleries, museums & cultural hotspots in Kolkata’s vibrant scene.
+      </div>
+      <a href="booknow.html" class="book-btn">Book Now</a>
+    </div>
+  </article>
+
+  <article class="package-card">
+    <img src="street market walk.webp" alt="Street Market Walk" class="package-img" />
+    <div class="package-content">
+      <div class="package-title">Street Market Walk</div>
+      <div class="package-price">₹2,600</div>
+      <div class="package-duration">1 Day</div>
+      <div class="itinerary">
+        Explore lively markets — New Market, Gariahat, and local street food stops.
+      </div>
+      <a href="booknow.html" class="book-btn">Book Now</a>
+    </div>
+  </article>
+
+  <article class="package-card">
+    <img src="kolkatanight.jpeg" alt="Kolkata Nightlife Experience" class="package-img" />
+    <div class="package-content">
+      <div class="package-title">Kolkata Nightlife Experience</div>
+      <div class="package-price">₹3,800</div>
+      <div class="package-duration">Evening</div>
+      <div class="itinerary">
+        Discover Kolkata’s pubs, lounges & live music venues for an unforgettable night.
+      </div>
+      <a href="booknow.html" class="book-btn">Book Now</a>
+    </div>
+  </article>
+
+  <article class="package-card">
+    <img src="museum tour.jpeg" alt="Heritage Museums Tour" class="package-img" />
+    <div class="package-content">
+      <div class="package-title">Heritage Museums Tour</div>
+      <div class="package-price">₹3,500</div>
+      <div class="package-duration">1 Day</div>
+      <div class="itinerary">
+        Visit iconic museums — Indian Museum, Marble Palace & more with guided stories.
+      </div>
+      <a href="booknow.html" class="book-btn">Book Now</a>
+    </div>
+  </article>
+
+</main>
+
+</body>
+</html>

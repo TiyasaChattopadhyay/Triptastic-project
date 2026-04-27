@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Triptastic FAQ - Kolkata Travel Planner</title>
+  <style>
+    :root {
+      --primary: #c7766f;
+      --secondary: #6c5ce7;
+      --accent: #00cec9;
+      --bg-light: #fdf6f0;
+      --text-dark: #2d3436;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: url('faq.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: var(--text-dark);
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Overlay for readability */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: rgba(255, 255, 255, 0.7);
+      z-index: -1;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 40px;
+      color: var(--secondary);
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+      animation: fadeIn 1s ease;
+    }
+
+    .faq-item {
+      background: #ffffff;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      overflow: hidden;
+    }
+
+    .faq-item:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .faq-question {
+      padding: 18px 24px;
+      background: var(--primary);
+      color: white;
+      cursor: pointer;
+      position: relative;
+      font-weight: bold;
+      font-size: 1.1rem;
+      transition: background 0.3s ease;
+    }
+
+    .faq-question:hover {
+      background: #fc9873;
+    }
+
+    .faq-question::after {
+      content: '+';
+      position: absolute;
+      right: 24px;
+      font-size: 1.5rem;
+      transition: transform 0.3s;
+    }
+
+    .faq-question.active::after {
+      content: '-';
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      background-color: #f0f0f0;
+      color: #333;
+      padding: 0 24px;
+      transition: all 0.4s ease;
+    }
+
+    .faq-answer.open {
+      max-height: 300px;
+      padding: 18px 24px;
+    }
+
+    /* Back to Home Button */
+    .back-home {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 20px;
+      background-color: var(--secondary);
+      color: white;
+      border: none;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s ease;
+      text-align: center;
+    }
+
+    .back-home:hover {
+      background-color: #5e50cc;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2> Frequently Asked Questions – Triptastic Kolkata</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">What is Triptastic?</div>
+      <div class="faq-answer">
+        Triptastic is your travel companion for exploring Kolkata. We help you plan trips, find top destinations, and experience authentic local culture.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Is Triptastic free to use?</div>
+      <div class="faq-answer">
+        Yes! Triptastic is free for basic travel planning. Premium features like expert-led tours may have minimal fees.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Can I book transportation through Triptastic?</div>
+      <div class="faq-answer">
+        Definitely! We help you book local taxis, metro passes, and even unique tram rides.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Does Triptastic offer guided tours?</div>
+      <div class="faq-answer">
+        Yes, we offer curated heritage walks, food tours, and personalized local experiences.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">How can I contact Triptastic support?</div>
+      <div class="faq-answer">
+        You can email us at <strong>support@triptastic.in</strong> or call our 24/7 helpline at <strong>+91-98765-43210</strong>.
+      </div>
+    </div>
+
+    <!-- Back to Home -->
+    <div style="text-align: center;">
+      <a href="Samhome.php" class="back-home">← Back to Home</a>
+    </div>
+  </div>
+
+  <script>
+    const questions = document.querySelectorAll('.faq-question');
+
+    questions.forEach(q => {
+      q.addEventListener('click', () => {
+        q.classList.toggle('active');
+        const answer = q.nextElementSibling;
+        answer.classList.toggle('open');
+      });
+    });
+  </script>
+</body>
+</html>

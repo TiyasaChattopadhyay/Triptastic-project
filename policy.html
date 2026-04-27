@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy – Triptastic Kolkata</title>
+  <style>
+    :root {
+      --primary: #0944e5;
+      --secondary: #9eb7ca;
+      --white: #ffffff;
+      --text-dark: #2d3436;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: url('ppolicy.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: var(--text-dark);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    /* Subtle overlay for text readability */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: rgba(255, 255, 255, 0.6); /* Adjusted opacity */
+      z-index: -1;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    h1 {
+      text-align: center;
+      color: var(--primary);
+      font-size: 2.7rem;
+      opacity: 0;
+      animation: fadeIn 0.8s ease forwards;
+    }
+
+    .policy-box {
+      background: var(--white);
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      padding: 30px 25px;
+      transform: translateY(30px) scale(0.95);
+      opacity: 0;
+      animation: slideUp 0.8s forwards;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .policy-box:hover {
+      transform: translateY(0) scale(1.02);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Staggered animation for boxes */
+    .policy-box:nth-child(2) { animation-delay: 0.2s; }
+    .policy-box:nth-child(3) { animation-delay: 0.4s; }
+    .policy-box:nth-child(4) { animation-delay: 0.6s; }
+    .policy-box:nth-child(5) { animation-delay: 0.8s; }
+    .policy-box:nth-child(6) { animation-delay: 1s; }
+    .policy-box:nth-child(7) { animation-delay: 1.2s; }
+
+    h2 {
+      color: var(--secondary);
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+
+    p, ul {
+      font-size: 1rem;
+      color: #e5930e;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .back-home {
+      display: inline-block;
+      margin: 40px auto 0;
+      padding: 14px 28px;
+      background-color: var(--secondary);
+      color: var(--white);
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s ease, transform 0.3s ease;
+      text-align: center;
+    }
+
+    .back-home:hover {
+      background-color: #2875d8;
+      transform: translateY(-2px);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from {
+        transform: translateY(30px) scale(0.95);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+    }
+
+    @media screen and (max-width: 768px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      .container {
+        padding: 20px;
+      }
+
+      .policy-box {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Privacy Policy</h1>
+
+    <div class="policy-box">
+      <h2>1. Information We Collect</h2>
+      <p>We collect information such as your name, email address, location (with permission), and preferences to help you plan trips effectively.</p>
+    </div>
+
+    <div class="policy-box">
+      <h2>2. How We Use Your Information</h2>
+      <ul>
+        <li>To personalize your travel recommendations</li>
+        <li>To improve our services and features</li>
+        <li>To communicate updates or offers if you opt in</li>
+      </ul>
+    </div>
+
+    <div class="policy-box">
+      <h2>3. Data Sharing and Security</h2>
+      <p>Your data is never sold. We only share necessary information with partners helping provide your services. All data is encrypted and protected with security best practices.</p>
+    </div>
+
+    <div class="policy-box">
+      <h2>4. Cookies</h2>
+      <p>We use cookies to enhance site performance and user experience. You can manage cookie settings in your browser preferences.</p>
+    </div>
+
+    <div class="policy-box">
+      <h2>5. Your Rights</h2>
+      <p>You may request to access, modify, or delete your data anytime. Just contact our support team.</p>
+    </div>
+
+    <div class="policy-box">
+      <h2>6. Contact Information</h2>
+      <p>Questions? Email us at <strong>privacy@triptastic.in</strong> or call <strong>+91-54321-12345</strong>.</p>
+    </div>
+
+    <div style="text-align: center;">
+      <a href="Samhome.php" class="back-home">← Back to Home</a>
+    </div>
+  </div>
+
+</body>
+</html>

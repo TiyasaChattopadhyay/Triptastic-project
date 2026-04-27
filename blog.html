@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kolkata Tour Blog - Triptastic</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: url('images/kolkata-blog-bg.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+
+    .overlay {
+      background-color: rgba(169, 248, 235, 0.7);
+      padding: 40px 20px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.8rem;
+      margin-bottom: 40px;
+      color: #ffcc00;
+    }
+
+    .blog-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .blog-card {
+      background: #ffffffdd;
+      border-radius: 12px;
+      overflow: hidden;
+      width: 300px;
+      color: #ab1b1b;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .blog-card:hover {
+      transform: scale(1.03);
+    }
+
+    .blog-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .blog-content {
+      padding: 15px;
+    }
+
+    .blog-content h3 {
+      margin: 0 0 10px;
+      color: #cc0000;
+    }
+
+    .blog-content p {
+      font-size: 0.95rem;
+      color: #333;
+    }
+
+    .back-button {
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    .back-button a {
+      text-decoration: none;
+      background: #ffcc00;
+      color: #000;
+      padding: 12px 25px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 1rem;
+      transition: background 0.3s ease;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    }
+
+    .back-button a:hover {
+      background: #e6b800;
+      color: #111;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <div>
+      <h1>Explore Our Travel Stories</h1>
+
+      <div class="blog-container">
+        <div class="blog-card">
+          <img src="victoriaa.jpg" alt="Victoria Memorial" />
+          <div class="blog-content">
+            <h3>Morning Walk at Victoria Memorial</h3>
+            <p>Experience serenity as the sun rises behind this marble marvel. A perfect start to your day in Kolkata.</p>
+          </div>
+        </div>
+
+        <div class="blog-card">
+          <img src="durga.jpg" alt="Durga Puja" />
+          <div class="blog-content">
+            <h3>Durga Puja Diaries</h3>
+            <p>A glimpse into Kolkata’s biggest cultural celebration filled with colors, lights, and devotion.</p>
+          </div>
+        </div>
+
+        <div class="blog-card">
+          <img src="foodd.jpg" alt="Street Food" />
+          <div class="blog-content">
+            <h3>Street Food Trail</h3>
+            <p>From kathi rolls to phuchkas — follow our food blogger's journey across the iconic food joints.</p>
+          </div>
+        </div>
+
+        <div class="blog-card">
+          <img src="bridge.jpg" alt="Howrah Bridge" />
+          <div class="blog-content">
+            <h3>Sunset by the Hooghly</h3>
+            <p>Watch the city glow as you walk along the ghats near Howrah Bridge during golden hour.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Back to home button -->
+    <div class="back-button">
+      <a href="Samhome.php">← Back to Home Page</a>
+    </div>
+  </div>
+</body>
+</html>

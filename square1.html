@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Historical & Heritage - Kolkata</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #fceaf3;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      background-color: #fff4e6;
+      padding: 2rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+      color: #b45f06;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+     .card h2 {
+  margin: 0.8rem;
+  font-size: 1.3rem;
+  color: #e47c1bf8;
+  position: relative;
+  display: inline-block;
+}
+
+.card h2:hover::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  height: 2px;
+  width: 100%;
+  background-color: #f0a662;
+}
+    .card p {
+      margin: 0 0.8rem 1rem;
+      font-size: 0.95rem;
+    }
+.home-button {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.home-button a {
+  background-color: #f85e53;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.home-button a:hover {
+  background-color: #db5050;
+}
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1> Some Historical & Heritage Sites of Kolkata</h1>
+    <p><b>Discover the grand past and architectural elegance of Kolkata's historical landmarks.</b></p>
+  </header>
+
+  <main>
+    <div class="card">
+      <img src="vic.jpg" alt="Victoria Memorial">
+      <h2>Victoria Memorial</h2>
+      <p><b>Victoria Memorial is a majestic white marble monument built in memory of Queen Victoria. Surrounded by gardens, it now serves as a museum showcasing colonial and Indian history. </b></p>
+    </div>
+
+    <div class="card">
+      <img src="muse.jpg" alt="Indian Museum">
+      <h2>Indian Museum</h2>
+      <p><b>Indian Museum, founded in 1814, is the oldest and largest museum in India. It houses rare artifacts, including fossils, mummies, and ancient sculptures.</b></p>
+    </div>
+
+    <div class="card">
+      <img src="marble.jpg" alt="Marble Palace">
+      <h2>Marble Palace</h2>
+      <p><b>Marble Palace is a 19th-century mansion known for its elegant marble floors, sculptures, and European art. It remains one of Kolkata’s best-preserved private heritage homes.</b></p>
+    </div>
+
+    <div class="card">
+      <img src="jora.jpg" alt="Jorasanko Thakur Bari">
+      <h2>Jorasanko Thakur Bari</h2>
+      <p><b>Jorasanko Thakur Bari is the ancestral home of Rabindranath Tagore. Now a museum, it offers a glimpse into the poet’s life, works, and Bengal’s cultural renaissance.</b></p>
+    </div>
+
+    <div class="card">
+      <img src="stpauls.jpg" alt="St. Paul’s Cathedral">
+      <h2>St. Paul’s Cathedral</h2>
+      <p><b>St. Paul’s Cathedral is a stunning Anglican cathedral with Gothic Revival architecture. Built in 1847, it's known for its serene atmosphere and beautiful stained-glass windows.</b></p>
+    </div>
+
+    <div class="card">
+      <img src="townhall.jpg" alt="Town Hall">
+      <h2>Town Hall</h2>
+      <p><b>Town Hall is a neoclassical building built in 1813, used for public meetings and gatherings during British rule. It now serves as a museum showcasing Kolkata’s colonial past.</b></p>
+    </div>
+
+    <div class="card">
+      <img src="met.jpg" alt="Metcalfe Hall">
+      <h2>Metcalfe Hall</h2>
+      <p><b>Metcalfe Hall is a heritage building inspired by Greek architecture, featuring tall Corinthian columns. It once served as a public library and now hosts cultural exhibitions.</b></p>
+    </div>
+
+    <div class="card">
+      <img src="writers.jpg" alt="Writers’ Building">
+      <h2>Writers’ Building</h2>
+      <p><b>Writers’ Building is a grand colonial structure that once housed British clerks or “writers.” Located in B.B.D. Bagh, it later became the seat of the West Bengal government.</b></p>
+    </div>
+    <div class="card">
+      <img src="post.jpg" alt="General Post Office">
+      <h2>General Post Office</h2>
+      <p><b>General Post Office (GPO) is Kolkata’s central post office, built in 1868 with a grand white dome and Corinthian pillars. It stands as a symbol of British-era communication and architectural elegance.</b></p>
+    </div>
+    <div class="card">
+      <img src="raj.jpg" alt="raj bhavan">
+      <h2>Raj Bhavan</h2>
+      <p><b>Raj Bhavan is the official residence of the Governor of West Bengal, built in 1803. With grand colonial architecture, it was once known as the "Government House" during British rule.</b></p>
+    </div>
+    <div class="card">
+      <img src="sha.jpg" alt="Shaheed Minar">
+      <h2>Shaheed Minar</h2>
+      <p><b>Shaheed Minar, formerly the Ochterlony Monument, is a historic tower in central Kolkata built in 1828. It now stands as a tribute to India’s freedom fighters and offers a panoramic view from the top.</b></p>
+    </div>
+    <div class="card">
+      <img src="john.jpg" alt="St. John's Church">
+      <h2>St. John's Church</h2>
+      <p><b>St. John’s Church is one of Kolkata’s oldest churches, built in 1787. It features colonial-era tombs, including Job Charnock’s, and houses a unique Last Supper painting with British faces.</b></p>
+    </div>
+  </main>
+<div class="home-button">
+  <a href="Samhome.php">← Back to Home</a>
+</div>
+</body>
+</html>

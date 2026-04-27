@@ -1,0 +1,157 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Religious & Spiritual - Kolkata</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: linear-gradient(to right, #ffe6f0, #e0f7fa);
+      color: #2e2e2e;
+    }header {
+  text-align: center;
+  background-color: #f1dae8;
+  padding: 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #c2185b;
+  position: relative;
+  display: inline-block;
+}
+
+header p {
+  font-size: 1.1rem;
+  color: #6a1b9a;
+  font-weight: bold;
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.04);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+.card h2 {
+  margin: 0.8rem;
+  font-size: 1.3rem;
+  color: #ad1457;
+  position: relative;
+  display: inline-block;
+}
+
+.card h2:hover::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  height: 2px;
+  width: 100%;
+  background-color: #ad1457;
+}
+
+.card p {
+  margin: 0 0.8rem 1rem;
+  font-size: 0.95rem;
+  font-weight: bold;
+}
+
+.home-button {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.home-button a {
+  background-color: #d81b60;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.home-button a:hover {
+  background-color: #880e4f;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 2rem;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Some Religious & Spiritual Sites in Kolkata</h1>
+    <p>Spiritual sanctuaries and sacred architecture of devotion and peace.</p>
+  </header>  <main>
+    <div class="card">
+      <img src="kalighat.jpg" alt="Kalighat Kali Temple">
+      <h2>Kalighat Kali Temple</h2>
+      <p><b>A revered Shakti Peeth dedicated to Goddess Kali, Kalighat is one of the holiest Hindu temples in India and a must-visit spiritual spot in Kolkata.</b></p>
+    </div><div class="card">
+  <img src="dakshineswar.jpg" alt="Dakshineswar Kali Temple">
+  <h2>Dakshineswar Kali Temple</h2>
+  <p><b>Built by Rani Rashmoni in the 19th century, this majestic riverside temple complex is known for its association with Sri Ramakrishna and serene ambiance.</b></p>
+</div>
+
+<div class="card">
+  <img src="belur.jpg" alt="Belur Math">
+  <h2>Belur Math</h2>
+  <p><b>Headquarters of the Ramakrishna Mission, Belur Math blends Hindu, Christian, and Islamic architecture symbolizing unity in spirituality and peace.</b></p>
+</div>
+<div class="card">
+  <img src="birla_mandir.jpg" alt="Birla Mandir">
+  <h2>Birla Mandir</h2>
+  <p><b>A grand white marble temple dedicated to Lord Krishna and Radha, featuring intricate carvings and calm surroundings perfect for spiritual reflection.</b></p>
+</div>
+
+<div class="card">
+  <img src="iskcon.jpg" alt="Iskcon Temple">
+  <h2>ISKCON Temple</h2>
+  <p><b>Run by the International Society for Krishna Consciousness, this vibrant temple attracts devotees with its chants, rituals, and prasadam.</b></p>
+</div>
+
+<div class="card">
+  <img src="jain_temple.jpg" alt="Pareshnath Jain Temple">
+  <h2>Pareshnath Jain Temple</h2>
+  <p><b>A beautifully decorated temple with glass mosaics, colorful floral motifs, and peaceful gardens — a significant site for Jain worshippers.</b></p>
+</div>
+
+  </main>  <div class="home-button">
+    <a href="Samhome.php">← Back to Home</a>
+  </div>
+</body>
+</html>

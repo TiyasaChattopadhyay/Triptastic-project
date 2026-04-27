@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Customer Service – Triptastic Kolkata</title>
+  <style>
+    :root {
+      --primary: #ff6f61;
+      --secondary: #6c5ce7;
+      --white: #ffffff;
+      --text-dark: #2d3436;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: url('cust.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: var(--text-dark);
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* White overlay for readability */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: rgba(255, 255, 255, 0.75);
+      z-index: -1;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 40px 20px;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      animation: fadeInSlide 1s ease;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: var(--secondary);
+      text-align: center;
+      margin-bottom: 30px;
+      animation: fadeIn 1s ease;
+    }
+
+    .info-section {
+      margin-bottom: 30px;
+    }
+
+    .info-section h2 {
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .info-section p {
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    .contact-card {
+      background: #f0f0f0;
+      padding: 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: fadeInSlide 1.2s ease forwards;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    .back-home {
+      display: inline-block;
+      margin: 30px auto 0;
+      padding: 12px 24px;
+      background-color: var(--secondary);
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background 0.3s ease, transform 0.3s ease;
+      text-align: center;
+    }
+
+    .back-home:hover {
+      background-color: #5e50cc;
+      transform: translateY(-2px);
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInSlide {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      .container {
+        padding: 25px 15px;
+      }
+
+      .back-home {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Customer Service</h1>
+
+    <div class="info-section">
+      <h2>Need Help?</h2>
+      <p>Our Triptastic support team is here to assist you 24/7 with any travel planning, bookings, feedback, or concerns you may have. We strive to make your journey through Kolkata smooth and memorable!
+      </p>
+    </div>
+
+    <div class="contact-card">
+      <h2>Email Support</h2>
+      <p>Reach us at <strong>support@triptastic.in</strong>. We respond within 6-12 hours.</p>
+    </div>
+
+    <div class="contact-card">
+      <h2> Call Us</h2>
+      <p>24/7 Helpline: <strong>+91-54321-12345</strong></p>
+    </div>
+
+    <div class="contact-card">
+      <h2>Live Chat</h2>
+      <p>Use the chat option at the bottom of your screen to connect with a live agent.</p>
+    </div>
+
+    <div class="contact-card">
+      <h2>Visit Us</h2>
+      <p>Triptastic HQ, College Street, Kolkata - 700016, West Bengal, India</p>
+    </div>
+
+    <div style="text-align: center;">
+      <a href="Samhome.php" class="back-home">← Back to Home</a>
+    </div>
+  </div>
+
+</body>
+</html>

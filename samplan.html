@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Trip Packages - Triptastic</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f0f4f8;
+        background: url('planbg.jpeg') no-repeat center center fixed;
+      
+      color: #333;
+    }.package-card {
+  background: linear-gradient(145deg, #ffffff, #f1f9ff);
+  border-radius: 12px;
+  width: 300px;
+  flex: none;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  border-left: 6px solid #007BFF; /* Default blue */
+}
+
+.package-card:nth-child(2n) {
+  border-left-color: #28a745; /* Green edge */
+}
+
+.package-card:nth-child(3n) {
+  border-left-color: #ff9800; /* Orange edge */
+}
+
+.package-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+      .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 4px;
+      background: #dcece9;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      border-radius: 0 0 50px 50px;
+      border-bottom: #eddde0;
+    }
+
+    .logo img {
+      width: 140px;
+      border: 4px solid #fff;
+      border-radius: 50%;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .logo img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.7);
+    }
+
+    .navbar a {
+      margin: 0 15px;
+      font-weight: bold;
+      text-decoration: none;
+      color: #000;
+      position: relative;
+      transition: color 0.3s ease;
+      font-size: 20px;
+    }
+
+    .navbar a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 3.5px;
+      display: block;
+      margin-top: 5px;
+      right: 0;
+      background: #007BFF;
+      transition: width 0.3s ease;
+    }
+
+    .navbar a:hover {
+      color: #007BFF;
+    }
+
+    .navbar a:hover::after {
+      width: 100%;
+      left: 0;
+      background: #007BFF;
+    }
+
+  
+
+    .navbar {
+      display: flex;
+      align-items: center;
+    }
+
+
+    h1 {
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 32px;
+      color: #007BFF;
+    }
+
+    .slider-container {
+      position: relative;
+      max-width: 100%;
+      overflow: hidden;
+      padding: 20px;
+    }
+
+    .slider {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      padding-bottom: 20px;
+    }
+
+    .slider::-webkit-scrollbar {
+      display: none;
+    }
+
+    .package-card {
+      background: #fff;
+      border-radius: 12px;
+      width: 300px;
+      flex: none;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .package-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .package-img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px 12px 0 0;
+    }
+
+    .package-content {
+      padding: 15px;
+      flex-grow: 1;
+    }
+
+    .package-title {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .package-price {
+      color: #28a745;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .package-duration {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 10px;
+    }
+
+    .itinerary {
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+
+    .book-btn {
+      background: #007BFF;
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      font-weight: bold;
+      display: inline-block;
+      text-align: center;
+    }
+
+    .book-btn:hover {
+      background: #0056b3;
+    }
+
+    .arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255, 255, 255, 0.8);
+      border: none;
+      font-size: 24px;
+      cursor: pointer;
+      z-index: 1;
+      padding: 10px 15px;
+      border-radius: 50%;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    .arrow:hover {
+      background: #007BFF;
+      color: white;
+    }
+
+    .arrow.left {
+      left: 10px;
+    }
+
+    .arrow.right {
+      right: 10px;
+    }
+
+    @media (max-width: 600px) {
+      .package-card {
+        width: 260px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+     <div class="header">
+    <div class="logo"><img src="logowo.png" alt="Logo" /></div>
+    <div class="navbar">
+      <a href="Samhome.php">HOME</a>
+      <a href="abouts6.html">ABOUT</a>
+      <a href="samplan.html">TRIP PLANNING</a>
+      <a href="contact.html">CONTACT US</a>
+      <a href="morepage2.html">MORE</a>
+    </div>
+     </div>
+</header>
+
+<h1>Plan Your Perfect Trip to Kolkata</h1>
+
+<div class="slider-container">
+  <button class="arrow left" onclick="scrollSlider(-1)">‹</button>
+  <div class="slider" id="packageSlider">
+
+    <!-- Package Cards -->
+    <div class="package-card">
+      <img src="bow.jpg" class="package-img" alt="Heritage Tour">
+      <div class="package-content">
+        <div class="package-title">Heritage North</div>
+        <div class="package-price">₹4,999</div>
+        <div class="package-duration">2 Days / 1 Night</div>
+        <div class="itinerary">
+          Day 1: Marble Palace, College Street<br>
+          Day 2: Victoria Memorial, Indian Museum
+        </div>
+        <a href="booknow.html" class="book-btn">Book Now</a>
+      </div>
+    </div>
+      <div class="package-card">
+  <img src="azoo.jpeg" class="package-img" alt="South Kolkata Tour">
+  <div class="package-content">
+    <div class="package-title">Southside storeies</div>
+    <div class="package-price">₹3,999</div>
+    <div class="package-duration">2 Days</div>
+    <div class="itinerary">
+      Day 1: Rabindra Sarobar, Princep Ghat, local cafes<br>
+      Day 2: Kalighat Temple, South City Mall shopping
+    </div>
+    <a href="booknow.html" class="book-btn">Book Now</a>
+  </div>
+</div>
+
+
+    <div class="package-card">
+      <img src="stf.jpeg" class="package-img" alt="Food Tour">
+      <div class="package-content">
+        <div class="package-title">Street Food Safari and afe explorers</div>
+        <div class="package-price">₹2,999</div>
+        <div class="package-duration">1 Day</div>
+        <div class="itinerary">
+          Park Street, New Market, Esplanade<br>
+          Try 12 iconic dishes
+        </div>
+        <a href="booknow.html" class="book-btn">Book Now</a>
+      </div>
+    </div>
+
+    <div class="package-card">
+      <img src="co.jpeg" class="package-img" alt="Sundarbans">
+      <div class="package-content">
+        <div class="package-title">Side-clicks</div>
+        <div class="package-price">₹9,499</div>
+        <div class="package-duration">3 Days / 2 Nights</div>
+        <div class="itinerary">
+          Boat ride, village visit<br>
+          Jungle safari
+        </div>
+        <a href="booknow.html" class="book-btn">Book Now</a>
+      </div>
+    </div>
+
+    <div class="package-card">
+      <img src="temple.jpeg" class="package-img" alt="Temple Tour">
+      <div class="package-content">
+        <div class="package-title">Temple Trail</div>
+        <div class="package-price">₹3,499</div>
+        <div class="package-duration">2 Days</div>
+        <div class="itinerary">
+          Kalighat Temple, Dakshineswar, Belur Math
+        </div>
+        <a href="booknow.html" class="book-btn">Book Now</a>
+      </div>
+    </div>
+
+    <div class="package-card">
+      <img src="hb.jpeg" class="package-img" alt="Ganges">
+      <div class="package-content">
+        <div class="package-title">Ganges Evening Cruise</div>
+        <div class="package-price">₹1,999</div>
+        <div class="package-duration">Half Day</div>
+        <div class="itinerary">
+          Boat ride on the Hooghly, sunset view<br>
+          Live music & refreshments
+        </div>
+        <a href="booknow.html" class="book-btn">Book Now</a>
+      </div>
+    </div>
+<div class="package-card">
+  <img src="acro.jpg" class="package-img" alt="Cultural Kolkata">
+  <div class="package-content">
+    <div class="package-title">Tote-tales</div>
+    <div class="package-price">₹5,499</div>
+    <div class="package-duration">2 Days / 1 Night</div>
+    <div class="itinerary">
+      Day 1: Rabindra Bharati Museum, Nandan Theatre<br>
+      Day 2: Academy of Fine Arts, handicraft shopping, live Baul music
+    </div>
+    <a href="booknow.html" class="book-btn">Book Now</a>
+  </div>
+</div>
+<div class="package-card" style="justify-content: center; text-align: center; background: #e8f1ff;">
+  <div class="package-content">
+    <div class="package-title" style="color: #007BFF;">More Tour Packages</div>
+    <p style="color: #555;">Want more options? Check out our extended list!</p>
+    <a href="morepackages.html" class="book-btn" style="margin-top: 10px;">Explore More </a>
+  </div>
+</div>
+
+  </div>
+  <button class="arrow right" onclick="scrollSlider(1)">›</button>
+</div>
+
+<script>
+  function scrollSlider(direction) {
+    const slider = document.getElementById('packageSlider');
+    const scrollAmount = slider.clientWidth * 0.6;
+    slider.scrollBy({
+      left: direction * scrollAmount,
+      behavior: 'smooth'
+    });
+  }
+</script>
+
+</body>
+</html>

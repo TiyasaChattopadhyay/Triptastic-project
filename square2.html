@@ -1,0 +1,152 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <title>Cultural & Artistic - Kolkata</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #eaf7fc;
+      color: #222;
+    }header {
+  text-align: center;
+  background-color: #e0f0ff;
+  padding: 2rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #005577;
+  position: relative;
+  display: inline-block;
+}
+
+header p {
+  font-size: 1.1rem;
+  color: #444;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  width: 300px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+.card h2 {
+  margin: 0.8rem;
+  font-size: 1.3rem;
+  color: #0077aa;
+  position: relative;
+  display: inline-block;
+}
+
+.card h2:hover::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  height: 2px;
+  width: 100%;
+  background-color: #9eb5e7;
+}
+
+.card p {
+  margin: 0 0.8rem 1rem;
+  font-size: 0.95rem;
+  font-weight: bold;
+}
+
+.home-button {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.home-button a {
+  background-color: #0077aa;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.home-button a:hover {
+  background-color: #005577;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 2rem;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Some Cultural & Artistic Sites of Kolkata</h1>
+    <p><b>Celebrate the vibrant art, literature, and cultural spirit of the City of Joy.</b></p>
+  </header>  <main>
+    <div class="card">
+      <img src="academy.jpg" alt="Academy of Fine Arts">
+      <h2>Academy of Fine Arts</h2>
+      <p><b>One of the oldest cultural institutions in Kolkata, it hosts regular art exhibitions, plays, and cultural programs, serving as a hub for artists and theatre lovers alike.</b></p>
+    </div><div class="card">
+  <img src="nandan.jpg" alt="Nandan – West Bengal Film Centre">
+  <h2>Nandan – Film Centre</h2>
+  <p><b>Designed by Satyajit Ray, Nandan is the heart of Kolkata’s film culture. It screens regional and international films and is home to the Kolkata International Film Festival.</b></p>
+</div>
+
+<div class="card">
+  <img src="rabindra_sadan.jpg" alt="Rabindra Sadan">
+  <h2>Rabindra Sadan</h2>
+  <p><b>This iconic cultural complex is dedicated to Rabindranath Tagore. It hosts plays, classical music concerts, and literary events, embodying the city’s creative soul.</b></p>
+</div>
+
+<div class="card">
+  <img src="birla.jpg" alt="Birla Academy of Art and Culture">
+  <h2>Birla Academy of Art & Culture</h2>
+  <p><b>A prestigious gallery that promotes both modern and traditional Indian art. It features rotating exhibitions, cultural events, and an excellent permanent collection.</b></p>
+</div>
+
+<div class="card">
+  <img src="kcc.jpg" alt="Kolkata Centre for Creativity">
+  <h2>Kolkata Centre for Creativity</h2>
+  <p><b>A contemporary space for innovative, interdisciplinary art — from installations and performances to workshops — fostering a modern creative movement in the city.</b></p>
+</div>
+
+  </main>  <div class="home-button">
+    <a href="Samhome.php">← Back to Home</a>
+  </div>
+</body>
+</html
